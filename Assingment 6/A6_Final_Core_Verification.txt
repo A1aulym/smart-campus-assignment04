@@ -1,0 +1,15 @@
+Independent final-source core verification (ChatGPT-assisted; not browser UI)
+Node v22.16.0; TypeScript compiled from final exported source.
+T01 | 680–720 | Open | available | PASS | This time slot is available.
+T02 | 660–720 | Open | available | PASS | This time slot is available.
+T03 | 630–690 | Open | overlap | PASS | Overlaps existing booking "Calculus 101" (600–660 min).
+T04 | 720–840 | Open | available | PASS | This time slot is available.
+T05 | 720–841 | Open | too_long | PASS | Bookings may not exceed 120 minutes (requested 121 min).
+T06 | 540–570 | Open | before_current_time | PASS | Start must be after the current time (540 min).
+T07 | 500–530 | Open | before_current_time | PASS | Start must be after the current time (540 min).
+T08 | 720–700 | Open | invalid_interval | PASS | Interval must satisfy 0 ≤ start < end ≤ 1440 minutes.
+T09 | (blank)–720 | Open | invalid_interval | PASS | Please fill in the Start field before checking.
+T10 | 680–720 | Open | available | PASS | This time slot is available.
+T11 | 660–720 | Blocked | room_blocked | PASS | This room is currently blocked and cannot be booked.
+T12 | 680.5–720 | Open | invalid_interval | PASS | Start must be a whole number of minutes (0–1440).
+12/12 core checks passed; room data remained unchanged. Additional parser/preview assertions passed.
